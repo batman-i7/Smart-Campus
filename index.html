@@ -1,22 +1,55 @@
 <!DOCTYPE html>
 <html>
 <head>
-  <title>Smart Campus Companion</title>
+  <title>Dashboard | CampusConnect</title>
+  <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 
-<h2>📅 Events</h2>
-<ul id="events"></ul>
+<div class="layout">
+  <aside class="sidebar">
+    <div class="logo">🏫 CampusConnect</div>
+    <nav>
+      <a class="active" href="index.html">Dashboard</a>
+      <a href="map.html">Map</a>
+      <a href="events.html">Events</a>
+      <a href="faculty.html">Faculty</a>
+      <a href="classrooms.html">Classrooms</a>
+    </nav>
+    <div class="user">
+      <div class="avatar">N</div>
+      <div>
+        <strong>Alice Johnson</strong><br>
+        <small>Student</small>
+      </div>
+    </div>
+  </aside>
 
-<h2>👨‍🏫 Faculty</h2>
-<ul id="faculty"></ul>
+  <main class="content">
+    <h1>Dashboard</h1>
+    <p class="subtitle">Welcome to CampusConnect, your smart campus companion.</p>
 
-<h2>🏫 Classrooms</h2>
-<ul id="classrooms"></ul>
-
-<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
-<script src="app.js"></script>
+    <div class="grid">
+      <div class="card">
+        <h3>Available Faculty</h3>
+        <h2>4 / 6</h2>
+      </div>
+      <div class="card">
+        <h3>Free Classrooms</h3>
+        <h2>5 / 8</h2>
+      </div>
+      <div class="card">
+        <h3>Upcoming Event</h3>
+        <strong>Annual Tech Fest 2024</strong>
+        <p>January 12, 2026</p>
+      </div>
+      <div class="card">
+        <h3>Campus Map</h3>
+        <p>Explore interactive campus map</p>
+      </div>
+    </div>
+  </main>
+</div>
 
 </body>
 </html>
-s

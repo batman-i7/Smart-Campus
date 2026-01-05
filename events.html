@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Events | CampusConnect</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/data.js" defer></script>
+</head>
+<body>
+
+<div class="layout">
+  <aside class="sidebar">
+    <div class="logo">🏫 CampusConnect</div>
+    <nav>
+      <a href="index.html">Dashboard</a>
+      <a href="map.html">Map</a>
+      <a class="active" href="events.html">Events</a>
+      <a href="faculty.html">Faculty</a>
+      <a href="classrooms.html">Classrooms</a>
+    </nav>
+  </aside>
+
+  <main class="content">
+    <h1>Campus Events</h1>
+    <p class="subtitle">Stay updated with the latest happenings.</p>
+
+    <div class="grid" id="events"></div>
+  </main>
+</div>
+
+<script>
+const container = document.getElementById("events");
+events.forEach(e => {
+  container.innerHTML += `
+    <div class="card">
+      <h3>${e.title}</h3>
+      <p>📅 ${e.date}</p>
+      <p>📍 ${e.location}</p>
+      <p>${e.desc}</p>
+    </div>`;
+});
+</script>
+
+</body>
+</html>
